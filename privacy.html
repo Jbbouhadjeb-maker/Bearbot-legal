@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BearBot - Politique de confidentialité</title>
+  <style>
+    :root { --bg:#0b1020; --panel:#11172b; --text:#e8ecff; --muted:#aab3d8; --accent:#7dd3fc; --border:rgba(255,255,255,.08); }
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:linear-gradient(180deg,#0b1020,#11172b);color:var(--text);line-height:1.7}
+    .wrap{max-width:900px;margin:0 auto;padding:48px 20px 72px}
+    .card{background:rgba(17,23,43,.92);border:1px solid var(--border);border-radius:18px;padding:28px}
+    h1,h2{line-height:1.2} h2{margin-top:28px}
+    .muted{color:var(--muted)} a{color:var(--accent)}
+    ul{padding-left:22px} li{margin:8px 0}
+    code{background:rgba(255,255,255,.06);padding:2px 6px;border-radius:6px}
+    .top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+    .pill{display:inline-block;padding:8px 12px;border-radius:999px;background:rgba(125,211,252,.12);border:1px solid rgba(125,211,252,.22);color:var(--accent)}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="card">
+      <div class="top">
+        <div>
+          <h1>Politique de confidentialité de BearBot</h1>
+          <p class="muted">Dernière mise à jour : 20 août 2026</p>
+        </div>
+        <span class="pill">Confidentialité</span>
+      </div>
+
+      <p>Cette politique explique quelles données BearBot traite, pourquoi elles sont utilisées, combien de temps elles peuvent être conservées et comment nous contacter.</p>
+
+      <h2>1. Données traitées</h2>
+      <p>BearBot peut traiter les catégories de données suivantes, selon les fonctions utilisées par votre serveur :</p>
+      <ul>
+        <li>identifiant Discord de l'utilisateur</li>
+        <li>identifiant du serveur Discord</li>
+        <li>identifiant du salon choisi pour les rappels</li>
+        <li>identifiant du rôle configuré pour les mentions</li>
+        <li>fuseau horaire configuré pour le serveur</li>
+        <li>configuration des événements de rappel, notamment le nom, l'heure, le type d'événement, la date, l'intervalle, les jours choisis, le texte personnalisé et l'état activé/désactivé</li>
+        <li>journaux techniques et messages d'erreur liés au fonctionnement du bot</li>
+      </ul>
+
+      <h2>2. Comment ces données sont collectées</h2>
+      <p>Les données sont fournies directement par les utilisateurs qui configurent BearBot via les commandes Discord et les menus de configuration du bot. Le bot enregistre également la configuration nécessaire pour planifier et exécuter les rappels.</p>
+
+      <h2>3. Finalités du traitement</h2>
+      <p>Nous utilisons ces données uniquement pour :</p>
+      <ul>
+        <li>faire fonctionner les rappels programmés</li>
+        <li>afficher et modifier la configuration du bot</li>
+        <li>mentionner le bon rôle ou envoyer dans le bon salon</li>
+        <li>gérer le fuseau horaire et les dates d'exécution</li>
+        <li>corriger les bugs et améliorer la stabilité du service</li>
+        <li>prévenir les abus, la fraude ou une utilisation malveillante</li>
+      </ul>
+
+      <h2>4. Base de stockage</h2>
+      <p>D'après le fonctionnement actuel du bot, la configuration est enregistrée localement dans un fichier <code>config.json</code> sur le serveur d'hébergement du bot. Si vous ajoutez d'autres composants plus tard, comme une base de données ou un service de journalisation externe, il faudra mettre à jour cette politique.</p>
+
+      <h2>5. Partage des données</h2>
+      <p>Les données ne sont pas vendues. Elles ne sont partagées qu'avec les services techniques strictement nécessaires au fonctionnement de BearBot, par exemple l'hébergement ou la maintenance du bot. Aucun partage commercial n'est effectué.</p>
+
+      <h2>6. Conservation</h2>
+      <p>Les données de configuration sont conservées tant que le bot reste installé sur le serveur ou jusqu'à suppression manuelle. Si le bot est retiré d'un serveur, les données de configuration de ce serveur peuvent être conservées temporairement pour permettre une réactivation future, sauf demande de suppression ou suppression manuelle de votre part.</p>
+
+      <h2>7. Sécurité</h2>
+      <p>Nous mettons en place des mesures raisonnables pour protéger les données traitées par BearBot. Aucun système n'étant totalement sécurisé, nous ne pouvons toutefois pas garantir une sécurité absolue.</p>
+
+      <h2>8. Choix et droits des utilisateurs</h2>
+      <p>Vous pouvez demander la consultation, la correction ou la suppression des données liées à votre serveur ou à votre utilisation du bot, dans la mesure techniquement possible et légalement autorisée. Pour toute demande, contactez-nous à l'adresse indiquée ci-dessous.</p>
+
+      <h2>9. Mineurs</h2>
+      <p>BearBot n'est pas destiné à collecter volontairement des données personnelles d'enfants. Si vous pensez qu'une donnée a été traitée de manière inappropriée, contactez-nous pour demander sa suppression.</p>
+
+      <h2>10. Modifications de cette politique</h2>
+      <p>Cette politique peut être modifiée à tout moment afin de refléter les évolutions du bot ou des exigences légales. La version la plus récente restera disponible à cette adresse publique.</p>
+
+      <h2>11. Contact</h2>
+      <p>Pour toute question ou demande de suppression, contactez : <a href="mailto:support@example.com">support@example.com</a></p>
+    </div>
+  </main>
+</body>
+</html>
